@@ -292,7 +292,7 @@
       padding: 11px 12px;
       border: 1px solid var(--border);
       border-radius: 8px;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       background: #fff;
       color: var(--text);
       transition: border-color 0.15s ease;
@@ -423,7 +423,7 @@
       margin-top: 10px;
     }
 
-    .cta-box strong {
+    .cta-box > strong {
       display: block;
       margin-bottom: 6px;
       font-size: 0.96rem;
@@ -583,7 +583,7 @@
     <div class="topbar-inner">
       <a class="brand" href="./">
         <span class="brand-dot"></span>
-        BarèmeCrypto.fr
+        BarèmeCrypto
       </a>
       <div class="nav-links">
         <a href="#simulateur">Simulateur 2086</a>
@@ -634,11 +634,11 @@
         <div class="field">
           <label for="regime">Régime fiscal à simuler</label>
           <select id="regime">
-            <option value="pfu30">Flat Tax en vigueur — PFU 30 % (12,8 % IR + 17,2 % PS)</option>
-            <option value="reform314">Scénario réforme en débat — 31,4 % (simulation)</option>
-            <option value="tmi0">Option Barème Progressif — TMI 0 % (+ 17,2 % PS)</option>
-            <option value="tmi11">Option Barème Progressif — TMI 11 % (+ 17,2 % PS)</option>
-            <option value="tmi30">Option Barème Progressif — TMI 30 % (+ 17,2 % PS)</option>
+            <option value="pfu30">PFU 30 % — Flat Tax (12,8 + 17,2 %)</option>
+            <option value="reform314">Scénario réforme — 31,4 % (simulation)</option>
+            <option value="tmi0">Barème — TMI 0 % (+ 17,2 % PS)</option>
+            <option value="tmi11">Barème — TMI 11 % (+ 17,2 % PS)</option>
+            <option value="tmi30">Barème — TMI 30 % (+ 17,2 % PS)</option>
           </select>
           <span class="hint">Testez le PFU actuel, l'option barème (case 3CN) ou une hausse de taux.</span>
         </div>
