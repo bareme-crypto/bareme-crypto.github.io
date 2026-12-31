@@ -1,0 +1,30 @@
+{
+  "dataset": "Barème Fiscalité Crypto-Actifs France",
+  "version": "2027.1-pre",
+  "last_updated": "2026-12-31",
+  "jurisdiction": "France",
+  "legal_references": [
+    "Code général des impôts (CGI) - Article 150 VH bis",
+    "CGI - Article 1649 bis C (Déclaration des comptes d'actifs numériques à l'étranger)",
+    "CGI - Article 1736 IV (Amendes pour non-déclaration)",
+    "BOFiP - BOI-RPPM-PVBMC-30-10"
+  ],
+  "thresholds": {
+    "annual_cession_exemption_eur": 305
+  },
+  "tax_rates": {
+    "pfu_standard_percent": 30.0,
+    "pfu_ir_component_percent": 12.8,
+    "pfu_social_contributions_percent": 17.2,
+    "reform_scenario_percent": 31.4,
+    "progressive_scale_brackets_ir_percent": [0, 11, 30, 41, 45]
+  },
+  "penalties_unreported_foreign_accounts_eur": {
+    "standard_per_account": 750,
+    "high_balance_over_50k_per_account": 1500
+  },
+  "forms": {
+    "capital_gains": "Cerfa 2086",
+    "foreign_accounts": "Cerfa 3916-bis"
+  }
+}
