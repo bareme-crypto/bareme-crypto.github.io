@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bareme-crypto.github.io/sitemap.xml
