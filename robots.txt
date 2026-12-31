@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+Disallow: /README
+Disallow: /README.html
+
 Sitemap: https://bareme-crypto.github.io/sitemap.xml
