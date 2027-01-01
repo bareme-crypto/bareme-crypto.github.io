@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flat Tax Crypto 31,4 % en 2027 : Nouveau Taux PFU, Calcul &amp; Barème (3CN)</title>
+  <meta name="description" content="Tout comprendre sur le passage de la Flat Tax crypto de 30 % à 31,4 % pour la déclaration 2027 en France (12,8 % IR + 18,6 % PS) : calculateur d'impact, comparatif barème progressif (case 3CN) et règles 2086." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://bareme-crypto.github.io/flat-tax-crypto-31-4-2027.html" />
+
+  <!-- Open Graph / Partage -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://bareme-crypto.github.io/flat-tax-crypto-31-4-2027.html" />
+  <meta property="og:title" content="Flat Tax Crypto 31,4 % (2027) : Ce qui change vs 30 % &amp; Calculateur" />
+  <meta property="og:description" content="Hausse des prélèvements sociaux à 18,6 % : calculez l'impact réel du PFU à 31,4 % sur vos plus-values crypto et vérifiez si l'option barème progressif (3CN) est plus rentable." />
+
+  <!-- Données structurées JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Simulateur Impôt Crypto",
+            "item": "https://bareme-crypto.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Flat Tax Crypto 31,4 % (2027)",
+            "item": "https://bareme-crypto.github.io/flat-tax-crypto-31-4-2027.html"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Flat Tax Crypto 31,4 % en 2027 : Nouveau Taux PFU, Calcul et Comparatif Barème",
+        "description": "Analyse détaillée du taux de PFU à 31,4 % applicable aux plus-values d'actifs numériques déclarées en 2027 en France (12,8 % d'IR et 18,6 % de prélèvements sociaux).",
+        "url": "https://bareme-crypto.github.io/flat-tax-crypto-31-4-2027.html",
+        "inLanguage": "fr-FR",
+        "datePublished": "2027-01-01",
+        "dateModified": "2027-01-01",
+        "author": {
+          "@type": "Person",
+          "@id": "https://bareme-crypto.github.io/#author",
+          "name": "Julien Marchand",
+          "url": "https://github.com/bareme-crypto"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "BarèmeCrypto France",
+          "url": "https://bareme-crypto.github.io/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Pourquoi la Flat Tax crypto passe-t-elle de 30 % à 31,4 % pour la déclaration 2027 ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le taux d'impôt sur le revenu (12,8 %) reste inchangé, mais les prélèvements sociaux applicables aux plus-values d'actifs numériques sont passés de 17,2 % à 18,6 % à compter du 1er janvier 2026 (revenus déclarés au printemps 2027), portant le PFU global à 31,4 %."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "La hausse à 31,4 % modifie-t-elle le seuil d'exonération de 305 € ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. L'exonération annuelle prévue à l'article 150 VH bis du CGI reste fixée à 305 € de cessions imposables cumulées sur l'année civile. En dessous ou à égalité avec ce seuil, l'impôt dû est de 0 €."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Est-ce que les échanges crypto vers stablecoin (USDT, USDC) sont taxés à 31,4 % ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. Les échanges entre actifs numériques (y compris vers des stablecoins) restent en sursis d'imposition. Le taux de 31,4 % s'applique uniquement lors d'une conversion en monnaie fiat (euros) ou lors de l'achat d'un bien ou service."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vaut-il mieux choisir la Flat Tax 31,4 % ou le barème progressif (case 3CN) ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le barème progressif est plus avantageux si votre tranche marginale d'imposition (TMI) est de 0 % (taux effectif total de 18,6 % avec les prélèvements sociaux) ou de 11 % (taux effectif de 29,6 %). Dès la tranche à 30 %, le PFU à 31,4 % reste nettement plus intéressant."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --surface: #ffffff;
+      --surface-soft: #f0f3f0;
+      --text: #1a1f1c;
+      --muted: #5a645e;
+      --accent: #2c5540;
+      --accent-dark: #1f3e2e;
+      --accent-light: #e6efe9;
+      --border: #e2e4dd;
+      --danger: #b43c2f;
+      --warn-bg: #fdf6ea;
+      --warn-border: #e5c38a;
+      --radius: 12px;
+      --shadow: 0 2px 10px rgba(26, 31, 28, 0.04);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--text);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 16px;
+      font-size: 0.85rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+
+    .breadcrumb {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .breadcrumb a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .breadcrumb a:hover { text-decoration: underline; }
+
+    header { margin-bottom: 22px; }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-light);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: clamp(1.6rem, 3.2vw, 2.1rem);
+      line-height: 1.22;
+      margin-bottom: 14px;
+      letter-spacing: -0.025em;
+    }
+
+    .direct-answer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      padding: 15px 18px;
+      border-radius: 8px;
+      font-size: 0.96rem;
+      box-shadow: var(--shadow);
+    }
+
+    .meta-bar {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-top: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      letter-spacing: -0.015em;
+    }
+
+    h3 {
+      font-size: 1.03rem;
+      margin: 18px 0 8px;
+    }
+
+    p + p { margin-top: 12px; }
+
+    .tag-ref {
+      font-size: 0.76rem;
+      color: var(--muted);
+      background: var(--bg);
+      padding: 3px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .calc-input-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: flex-end;
+      margin-bottom: 18px;
+    }
+
+    .field {
+      flex: 1;
+      min-width: 220px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    label {
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    input {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.98rem;
+      background: #fff;
+      color: var(--text);
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(44, 85, 64, 0.1);
+    }
+
+    .quick-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .pill-btn {
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 640px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .card { padding: 18px; }
+    }
+
+    .kpi {
+      background: var(--surface-soft);
+      padding: 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .kpi-label {
+      font-size: 0.77rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .kpi-val {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-top: 3px;
+    }
+
+    .kpi-val.tax { color: var(--danger); }
+    .kpi-val.accent { color: var(--accent); }
+
+    .table-wrap { overflow-x: auto; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 0.89rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--surface-soft);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .good { color: var(--accent); font-weight: 600; }
+    .bad { color: var(--danger); font-weight: 600; }
+
+    .sim-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      background: var(--accent-light);
+      border: 1px solid #c6dacd;
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-top: 18px;
+    }
+
+    .sim-banner p {
+      font-size: 0.9rem;
+      color: var(--accent-dark);
+      max-width: 520px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.89rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .btn-primary:hover { background: var(--accent-dark); }
+
+    .cta-box {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 10px;
+      padding: 18px;
+      margin-top: 18px;
+    }
+
+    .cta-box > strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.96rem;
+      color: #3d2c12;
+    }
+
+    .cta-box p {
+      font-size: 0.88rem;
+      color: #544226;
+      margin-bottom: 14px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: var(--text);
+      color: #fff;
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: 7px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .cta-btn:hover { opacity: 0.92; }
+
+    ul.clean-list {
+      margin: 10px 0 0 18px;
+      color: var(--text);
+      font-size: 0.93rem;
+    }
+
+    ul.clean-list li { margin-bottom: 8px; }
+
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 13px 0;
+    }
+
+    details:last-of-type { border-bottom: none; }
+
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.15rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    details[open] summary::after { content: "−"; }
+
+    details p {
+      margin-top: 9px;
+      font-size: 0.91rem;
+      color: var(--muted);
+    }
+
+    .author-box {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-top: 22px;
+      font-size: 0.88rem;
+    }
+
+    .author-box a { color: var(--accent); font-weight: 500; }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.81rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+    }
+
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./">
+        <span class="brand-dot"></span>
+        BarèmeCrypto
+      </a>
+      <div class="nav-links">
+        <a href="./#simulateur">Simulateur 2086</a>
+        <a href="#comparateur">30 % vs 31,4 %</a>
+        <a href="#bareme-3cn">Option 3CN</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="./">Simulateur Impôt Crypto</a> &rsaquo; Flat Tax Crypto 31,4 % (2027)
+    </nav>
+
+    <header>
+      <span class="badge">Mise à jour fiscale • Déclaration 2027 (revenus 2026)</span>
+      <h1>Flat Tax Crypto à 31,4 % en 2027 : Nouveau Taux PFU, Calcul et Comparatif Barème</h1>
+      <p class="direct-answer">
+        Pour vos cessions d'actifs numériques réalisées depuis le <strong>1er janvier 2026</strong> (déclarées au printemps 2027), la Flat Tax (PFU) s'élève à <strong>31,4 %</strong> — soit <strong>12,8 %</strong> d'impôt sur le revenu et <strong>18,6 %</strong> de prélèvements sociaux (en hausse de +1,4 point par rapport à l'ancien taux de 30 %). Le seuil d'exonération annuel de <strong>305 €</strong> reste inchangé.
+      </p>
+      <div class="meta-bar">
+        <span>Par <strong>Julien Marchand</strong></span>
+        <span>Mis à jour le 1er janvier 2027</span>
+        <span>Références : CGI art. 150 VH bis &amp; Cerfa 2086</span>
+      </div>
+    </header>
+
+    <!-- 1. COMPARATEUR INTERACTIF 30% VS 31,4% VS BAREME -->
+    <section class="card" id="comparateur">
+      <div class="card-header">
+        <h2>Calculateur d'impact : 30 % vs 31,4 % vs Barème progressif</h2>
+        <span class="tag-ref">Simulation instantanée</span>
+      </div>
+
+      <div class="calc-input-row">
+        <div class="field">
+          <label for="pvInput">Votre plus-value nette annuelle imposable (€)</label>
+          <input type="number" id="pvInput" value="5000" min="0" step="any" />
+        </div>
+      </div>
+
+      <div class="quick-pills">
+        <button type="button" class="pill-btn" data-val="1000">1 000 €</button>
+        <button type="button" class="pill-btn" data-val="5000">5 000 €</button>
+        <button type="button" class="pill-btn" data-val="10000">10 000 €</button>
+        <button type="button" class="pill-btn" data-val="25000">25 000 €</button>
+        <button type="button" class="pill-btn" data-val="50000">50 000 €</button>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-label">Impôt au PFU 31,4 % (2027)</div>
+          <div class="kpi-val tax" id="outNew">1 570 €</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Ancien PFU 30 % (avant 2026)</div>
+          <div class="kpi-val" id="outOld">1 500 €</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Surcoût lié à la hausse (+1,4 pt)</div>
+          <div class="kpi-val tax" id="outDiff">+70 €</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Régime fiscal choisi</th>
+              <th>Taux global (IR + PS)</th>
+              <th>Impôt estimé</th>
+              <th>Écart vs PFU 31,4 %</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>PFU / Flat Tax 2027 (par défaut)</strong></td>
+              <td><strong>31,4 %</strong> (12,8 % + 18,6 %)</td>
+              <td><strong id="rowPfu">1 570 €</strong></td>
+              <td>Référence</td>
+            </tr>
+            <tr>
+              <td>Option Barème — TMI 0 % (case 3CN)</td>
+              <td>18,6 % (0 % + 18,6 %)</td>
+              <td id="rowTmi0">930 €</td>
+              <td class="good" id="diffTmi0">−640 € économisés</td>
+            </tr>
+            <tr>
+              <td>Option Barème — TMI 11 % (case 3CN)</td>
+              <td>29,6 % (11 % + 18,6 %)</td>
+              <td id="rowTmi11">1 480 €</td>
+              <td class="good" id="diffTmi11">−90 € économisés</td>
+            </tr>
+            <tr>
+              <td>Option Barème — TMI 30 % (case 3CN)</td>
+              <td>48,6 % (30 % + 18,6 %)</td>
+              <td id="rowTmi30">2 430 €</td>
+              <td class="bad" id="diffTmi30">+860 € de surcoût</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sim-banner">
+        <p><strong>Vous ne connaissez pas encore votre plus-value exacte ?</strong> Utilisez notre calculateur complet basé sur la formule du portefeuille global (Cerfa 2086).</p>
+        <a class="btn-primary" href="./#simulateur">Ouvrir le simulateur 2086 →</a>
+      </div>
+    </section>
+
+    <!-- 2. DETAIL DE LA HAUSSE -->
+    <section class="card">
+      <div class="card-header">
+        <h2>Ce qui change concrètement entre 30 % et 31,4 %</h2>
+        <span class="tag-ref">Décomposition IR / PS</span>
+      </div>
+      <p>
+        La hausse de la fiscalité sur les plus-values crypto ne touche pas la part d'impôt sur le revenu, mais uniquement les <strong>prélèvements sociaux</strong>. Voici la comparaison poste par poste :
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Composante du PFU</th>
+              <th>Cessions avant 2026</th>
+              <th>Cessions dès 2026 (Déclaration 2027)</th>
+              <th>Évolution</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Impôt sur le revenu (IR)</td>
+              <td>12,8 %</td>
+              <td><strong>12,8 %</strong></td>
+              <td>Inchangé</td>
+            </tr>
+            <tr>
+              <td>Prélèvements sociaux (PS)</td>
+              <td>17,2 %</td>
+              <td><strong>18,6 %</strong></td>
+              <td class="bad">+1,4 point</td>
+            </tr>
+            <tr>
+              <td><strong>Total Flat Tax (PFU)</strong></td>
+              <td><strong>30,0 %</strong></td>
+              <td><strong>31,4 %</strong></td>
+              <td class="bad"><strong>+14 € par tranche de 1 000 € de PV</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:14px; font-size:0.9rem; color:var(--muted);">
+        Note : même si vous cochez la case <strong>3CN</strong> pour opter pour le barème progressif, les prélèvements sociaux de <strong>18,6 %</strong> restent dus en intégralité sur vos plus-values imposables.
+      </p>
+    </section>
+
+    <!-- 3. QUAND CHOISIR LE BAREME PROGRESSIF 3CN -->
+    <section class="card" id="bareme-3cn">
+      <div class="card-header">
+        <h2>Flat Tax 31,4 % ou Barème progressif (case 3CN) : comment choisir ?</h2>
+        <span class="tag-ref">Déclaration 2042 C</span>
+      </div>
+      <p>
+        Par défaut, l'administration fiscale applique le PFU de 31,4 % sur le solde net de vos plus-values reporté depuis l'annexe <strong>Cerfa 2086</strong>. Toutefois, l'option expresse pour le barème progressif (en cochant la <strong>case 3CN</strong>) permet de réduire la facture dans deux cas précis :
+      </p>
+      <ul class="clean-list">
+        <li><strong>Foyer non imposable (TMI à 0 %) :</strong> vous ne payez que les 18,6 % de prélèvements sociaux au lieu de 31,4 %, soit une économie de <strong>12,8 points</strong> (128 € économisés par tranche de 1 000 € de plus-value).</li>
+        <li><strong>Tranche à 11 % (TMI à 11 %) :</strong> votre taux global passe à 29,6 % (11 % + 18,6 %), soit <strong>1,8 point de moins</strong> que le PFU, à condition que la plus-value crypto ne vous fasse pas basculer dans la tranche supérieure à 30 %.</li>
+        <li><strong>Tranches à 30 %, 41 % ou 45 % :</strong> ne cochez pas la case 3CN — le PFU à <strong>31,4 %</strong> reste systématiquement plus avantageux.</li>
+      </ul>
+
+      <div class="cta-box">
+        <strong>Multiples ventes, staking, carte crypto ou comptes sur Binance / Kraken / Revolut ?</strong>
+        <p>
+          Le taux de 31,4 % s'applique uniquement sur la plus-value nette calculée selon la méthode du portefeuille global (article 150 VH bis). Avec l'entrée en vigueur de la directive européenne <strong>DAC8</strong> depuis 2026, les plateformes déclarent automatiquement vos transactions au fisc. Automatisez votre rapport 2086 via API/CSV :
+        </p>
+        <a class="cta-btn" href="https://cointracking.info/fr/?ref=J824908" target="_blank" rel="nofollow sponsored noopener">
+          Générer mon rapport fiscal 2086 (-10 %) →
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. CE QUI NE CHANGE PAS EN 2027 -->
+    <section class="card">
+      <div class="card-header">
+        <h2>Les 4 règles qui ne changent pas pour la déclaration 2027</h2>
+      </div>
+      <ul class="clean-list">
+        <li><strong>Exonération jusqu'à 305 € :</strong> si la somme de toutes vos cessions imposables sur l'année civile ne dépasse pas 305 €, vous payez 0 € d'impôt.</li>
+        <li><strong>Sursis sur les échanges crypto-crypto :</strong> convertir du BTC en ETH ou en USDC/EURC reste exonéré tant qu'il n'y a pas de retour en monnaie fiat ou d'achat de bien/service.</li>
+        <li><strong>Non-report des moins-values :</strong> une perte nette constatée en 2026 ne peut pas être reportée sur vos gains de 2027 ou des années suivantes.</li>
+        <li><strong>Déclaration 3916-bis obligatoire :</strong> tout compte détenu sur une plateforme domiciliée hors de France doit être déclaré (amende de 750 € à 1 500 € par compte oublié). <a href="./#verif-3916" style="color:var(--accent); font-weight:600;">Vérifier mes plateformes ici</a>.</li>
+      </ul>
+    </section>
+
+    <!-- 5. FAQ -->
+    <section class="card" id="faq">
+      <div class="card-header">
+        <h2>Questions fréquentes sur la Flat Tax crypto 31,4 %</h2>
+      </div>
+      <details open>
+        <summary>Pourquoi la Flat Tax crypto passe-t-elle à 31,4 % en 2027 ?</summary>
+        <p>La part d'impôt sur le revenu reste fixée à 12,8 %, mais les prélèvements sociaux sur les revenus du capital et actifs numériques ont été relevés de 17,2 % à 18,6 % à partir du 1er janvier 2026 (revenus déclarés au printemps 2027).</p>
+      </details>
+      <details>
+        <summary>La hausse à 31,4 % s'applique-t-elle si je n'ai rien vendu en euros ?</summary>
+        <p>Non. Si vous avez uniquement acheté, conservé (hold) ou échangé des cryptomonnaies entre elles (y compris contre des stablecoins), il n'y a aucun fait générateur d'impôt. Pensez tout de même au formulaire 3916-bis si vos comptes sont à l'étranger.</p>
+      </details>
+      <details>
+        <summary>Peut-on déduire les frais de plateforme avant d'appliquer les 31,4 % ?</summary>
+        <p>Oui. Conformément au formulaire Cerfa 2086, les frais de transaction supportés lors de la cession viennent diminuer le prix de cession, ce qui réduit mécaniquement votre plus-value imposable.</p>
+      </details>
+      <details>
+        <summary>Comment calculer ma plus-value exacte avant d'appliquer le taux ?</summary>
+        <p>Vous devez utiliser la formule officielle du portefeuille global : <code>Prix de cession − (Prix total d'acquisition × Prix de cession / Valeur globale du portefeuille)</code>. Vous pouvez la simuler gratuitement sur notre <a href="./#simulateur" style="color:var(--accent); font-weight:600;">calculateur Cerfa 2086</a>.</p>
+      </details>
+    </section>
+
+    <!-- ENCART AUTEUR -->
+    <aside class="author-box">
+      <strong>À propos de l'auteur — Julien Marchand</strong>
+      <p style="color:var(--muted);">
+        Analyste indépendant en fiscalité des actifs numériques (France). Mainteneur du barème open-data <a href="./bareme-crypto-fr.json" download>BarèmeCrypto JSON v2027.2</a> et du <a href="./">simulateur open-source Cerfa 2086</a>.
+      </p>
+    </aside>
+
+    <footer>
+      <p>
+        <strong>Avertissement :</strong> Ce guide est fourni à titre informatif et pédagogique. Il ne constitue pas un conseil fiscal personnalisé. Référez-vous aux textes officiels sur <a href="https://www.legifrance.gouv.fr" target="_blank" rel="noopener">Légifrance</a> et <a href="https://bofip.impots.gouv.fr" target="_blank" rel="noopener">BOFiP</a>. Certains liens vers des logiciels fiscaux sont des liens partenaires.
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    const fmt = (n) => new Intl.NumberFormat('fr-FR', {
+      style: 'currency',
+      currency: 'EUR',
+      maximumFractionDigits: 2
+    }).format(n);
+
+    const pvInput = document.getElementById('pvInput');
+
+    function updateImpact() {
+      const pv = Math.max(0, parseFloat(pvInput.value) || 0);
+
+      const taxNew = pv * 0.314;
+      const taxOld = pv * 0.30;
+      const diffNewOld = taxNew - taxOld;
+
+      const taxTmi0 = pv * 0.186;
+      const taxTmi11 = pv * 0.296;
+      const taxTmi30 = pv * 0.486;
+
+      document.getElementById('outNew').textContent = fmt(taxNew);
+      document.getElementById('outOld').textContent = fmt(taxOld);
+      document.getElementById('outDiff').textContent = `+${fmt(diffNewOld)}`;
+
+      document.getElementById('rowPfu').textContent = fmt(taxNew);
+      document.getElementById('rowTmi0').textContent = fmt(taxTmi0);
+      document.getElementById('rowTmi11').textContent = fmt(taxTmi11);
+      document.getElementById('rowTmi30').textContent = fmt(taxTmi30);
+
+      document.getElementById('diffTmi0').textContent = `−${fmt(taxNew - taxTmi0)} économisés`;
+      document.getElementById('diffTmi11').textContent = `−${fmt(taxNew - taxTmi11)} économisés`;
+      document.getElementById('diffTmi30').textContent = `+${fmt(taxTmi30 - taxNew)} de surcoût`;
+    }
+
+    pvInput.addEventListener('input', updateImpact);
+    document.querySelectorAll('.pill-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        pvInput.value = btn.dataset.val;
+        updateImpact();
+      });
+    });
+
+    updateImpact();
+  </script>
+</body>
+</html>
